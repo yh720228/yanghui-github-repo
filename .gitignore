@@ -1,0 +1,49 @@
+# 乡村硅谷 GitHub 忽略规则
+
+# 运行环境与依赖
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 保护个人隐私与商业机密日记（重点防御）
+agent-core/*
+!agent-core/tianji_pavilion/
+
+# 大体积媒体归档、图片与视频（防止 Git 臃肿）
+Huanglong_Hotel_Archive/
+invoice_png_cache/
+all_invoices/
+all_invoices.json
+all_invoices_final.json
+*.mp4
+*.zip
+*.tar.gz
+*.rar
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# 大体积二进制文档（如无关项目的 PowerPoint、Word、PDF 等大文件）
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pdf
+
+# 敏感发票与财务流水表格（保护财务隐私）
+*.xlsx
+*.xls
+*.tsv
+*.csv
+Downloads/
+
+# 系统与临时文件
+.DS_Store
+*.log
+.accio/
+.vscode/
+tmp/
+temp/

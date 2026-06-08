@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 11pt 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left { display: flex; align-items: center; gap: 12pt; }
+.header-bar { width: 5pt; height: 22pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 17pt; margin: 0; font-weight: bold; }
+.step-badge { background: #D4A017; padding: 4pt 14pt; border-radius: 4pt; }
+.step-badge p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 16pt 30pt 14pt;
+  gap: 16pt;
+}
+.left-col {
+  width: 200pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.skills-intro {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+  flex: 1;
+}
+.skills-label p { color: #D4A017; font-size: 13pt; font-weight: bold; margin: 0 0 6pt 0; }
+.skills-def p { color: #A8C8E8; font-size: 9.5pt; margin: 0 0 10pt 0; line-height: 1.6; }
+.ab-title p { color: #FFFFFF; font-size: 10pt; font-weight: bold; margin: 0 0 6pt 0; }
+.ab-row { display: flex; gap: 8pt; margin-bottom: 5pt; }
+.ab-icon p { color: #D4A017; font-size: 10pt; margin: 0; flex-shrink: 0; }
+.ab-text p { color: #E8F0F8; font-size: 9pt; margin: 0; line-height: 1.4; }
+.right-col { flex: 1; display: flex; flex-direction: column; gap: 10pt; }
+.grid-title p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0 0 4pt 0; }
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8pt;
+  align-content: flex-start;
+}
+.skill-card {
+  width: calc(33.33% - 6pt);
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 10pt;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-bottom: 3pt solid #C8D8E8;
+}
+.skill-card.on { border-bottom-color: #D4A017; background: #FFFDF0; }
+.sk-icon p { font-size: 18pt; margin: 0 0 4pt 0; }
+.sk-name p { color: #1A3A5C; font-size: 9.5pt; font-weight: bold; margin: 0 0 3pt 0; }
+.skill-card.on .sk-name p { color: #8A6000; }
+.sk-desc p { color: #6A8AA8; font-size: 8pt; margin: 0; line-height: 1.4; }
+.sk-status { margin-top: 4pt; }
+.sk-status p { font-size: 7.5pt; font-weight: bold; margin: 0; }
+.sk-status.enabled p { color: #D4A017; }
+.sk-status.optional p { color: #8AA0B8; }
+.today-tip {
+  background: #E8F2FF;
+  border-left: 3pt solid #1A3A5C;
+  padding: 8pt 12pt;
+  border-radius: 0 4pt 4pt 0;
+}
+.today-tip p { color: #2A4A6A; font-size: 9.5pt; margin: 0; line-height: 1.5; }
+.today-tip span { color: #1A3A5C; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-left">
+    <div class="header-bar"></div>
+    <h1>第四步：开启 SKILLS——赋予幕僚行动能力</h1>
+  </div>
+  <div class="step-badge"><p>实操步骤 4/5</p></div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="skills-intro">
+      <div class="skills-label"><p>SKILLS = 工具箱</p></div>
+      <div class="skills-def"><p>让AI不只会"说话"，还能"行动"——搜索、阅读文件、生成文档、发邮件……</p></div>
+      <div class="ab-title"><p>AI擅长的（安全开放）：</p></div>
+      <div class="ab-row"><div class="ab-icon"><p>✓</p></div><div class="ab-text"><p>快速阅读与摘要大量文本</p></div></div>
+      <div class="ab-row"><div class="ab-icon"><p>✓</p></div><div class="ab-text"><p>生成结构化文档初稿</p></div></div>
+      <div class="ab-row"><div class="ab-icon"><p>✓</p></div><div class="ab-text"><p>联网搜索最新政策资讯</p></div></div>
+      <div class="ab-row"><div class="ab-icon"><p>✓</p></div><div class="ab-text"><p>数据整理与图表制作</p></div></div>
+      <div class="ab-title" style="margin-top:8pt;"><p>AI不擅长的（需人工把关）：</p></div>
+      <div class="ab-row"><div class="ab-icon"><p>✗</p></div><div class="ab-text"><p>政治立场判断与最终决策</p></div></div>
+      <div class="ab-row"><div class="ab-icon"><p>✗</p></div><div class="ab-text"><p>涉密信息处理</p></div></div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="grid-title"><p>Accio Work 内置技能（推荐政务场景开启）：</p></div>
+    <div class="skills-grid">
+      <div class="skill-card on">
+        <div class="sk-icon"><p>🔍</p></div>
+        <div class="sk-name"><p>网络搜索</p></div>
+        <div class="sk-desc"><p>实时检索最新政策、新闻、数据</p></div>
+        <div class="sk-status enabled"><p>★ 今日必开</p></div>
+      </div>
+      <div class="skill-card on">
+        <div class="sk-icon"><p>📄</p></div>
+        <div class="sk-name"><p>文件阅读</p></div>
+        <div class="sk-desc"><p>上传Word/PDF，AI秒读摘要</p></div>
+        <div class="sk-status enabled"><p>★ 今日必开</p></div>
+      </div>
+      <div class="skill-card on">
+        <div class="sk-icon"><p>✏️</p></div>
+        <div class="sk-name"><p>文档生成</p></div>
+        <div class="sk-desc"><p>输出Word格式的规范公文</p></div>
+        <div class="sk-status enabled"><p>★ 今日必开</p></div>
+      </div>
+      <div class="skill-card">
+        <div class="sk-icon"><p>📧</p></div>
+        <div class="sk-name"><p>邮件助手</p></div>
+        <div class="sk-desc"><p>起草、发送工作邮件</p></div>
+        <div class="sk-status optional"><p>按需开启</p></div>
+      </div>
+      <div class="skill-card">
+        <div class="sk-icon"><p>📅</p></div>
+        <div class="sk-name"><p>日历提醒</p></div>
+        <div class="sk-desc"><p>重要日程管理与提醒</p></div>
+        <div class="sk-status optional"><p>按需开启</p></div>
+      </div>
+      <div class="skill-card">
+        <div class="sk-icon"><p>📊</p></div>
+        <div class="sk-name"><p>数据分析</p></div>
+        <div class="sk-desc"><p>Excel数据处理与可视化</p></div>
+        <div class="sk-status optional"><p>按需开启</p></div>
+      </div>
+    </div>
+    <div class="today-tip">
+      <p>今日课堂操作：在Accio Work智能体设置中，找到 <span>"工具（Tools）"</span> 或 <span>"技能（Skills）"</span>，勾选"网络搜索""文件阅读""文档生成"三项，点击保存。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

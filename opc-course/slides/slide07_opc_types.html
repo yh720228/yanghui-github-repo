@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 13pt 30pt;
+  display: flex;
+  align-items: center;
+  gap: 12pt;
+}
+.header-bar { width: 5pt; height: 24pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 18pt; margin: 0; font-weight: bold; }
+.header p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 18pt 30pt 16pt;
+  gap: 14pt;
+  align-items: stretch;
+}
+.type-card {
+  flex: 1;
+  background: #FFFFFF;
+  border-radius: 8pt;
+  padding: 16pt 14pt;
+  display: flex;
+  flex-direction: column;
+  border-top: 5pt solid #C8D8E8;
+}
+.type-card.gov {
+  border-top-color: #D4A017;
+  background: #FFFDF0;
+  box-shadow: 0 4pt 16pt rgba(212,160,23,0.18);
+  transform: scale(1.02);
+}
+.type-icon {
+  font-size: 22pt;
+  margin-bottom: 8pt;
+}
+.type-icon p { margin: 0; font-size: 22pt; }
+.type-name p {
+  color: #1A3A5C;
+  font-size: 13pt;
+  font-weight: bold;
+  margin: 0 0 4pt 0;
+}
+.type-card.gov .type-name p { color: #8A6000; }
+.type-tag {
+  display: inline-block;
+  margin-bottom: 10pt;
+}
+.type-tag p {
+  color: #FFFFFF;
+  font-size: 8pt;
+  background: #5A8AB0;
+  padding: 2pt 8pt;
+  border-radius: 3pt;
+  margin: 0;
+  display: inline;
+}
+.type-card.gov .type-tag p { background: #D4A017; color: #1A3A5C; }
+.type-crowd p {
+  color: #5A7A9A;
+  font-size: 9pt;
+  margin: 0 0 4pt 0;
+  font-weight: bold;
+}
+.type-desc p {
+  color: #4A6A8A;
+  font-size: 9.5pt;
+  margin: 0 0 6pt 0;
+  line-height: 1.5;
+}
+.type-metric {
+  margin-top: auto;
+  padding-top: 8pt;
+  border-top: 1pt solid #E0E8F0;
+}
+.type-metric p {
+  color: #8AA0B8;
+  font-size: 8.5pt;
+  margin: 0;
+  line-height: 1.4;
+}
+.type-card.gov .type-metric p { color: #8A6000; font-weight: bold; }
+.arrow-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 30pt;
+  flex-shrink: 0;
+}
+.arrow-label p { color: #D4A017; font-size: 10pt; margin: 0; font-weight: bold; text-align: center; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <div>
+    <h1>精英 OPC 四大类型：您属于哪一类？</h1>
+    <p>衡量标准不是金钱，而是：借助AI构建了多完整的数字组织能力</p>
+  </div>
+</div>
+<div class="body">
+  <div class="type-card">
+    <div class="type-icon"><p>💼</p></div>
+    <div class="type-name"><p>商业型 OPC</p></div>
+    <div class="type-tag"><p>创业者</p></div>
+    <div class="type-crowd"><p>人群：技术精英、海归、AI专业人才</p></div>
+    <div class="type-desc"><p>以专业优势在特定领域发力，实现商业成功。独立开发者、SaaS产品、垂直解决方案。</p></div>
+    <div class="type-metric"><p>衡量：营收规模 / 商业价值</p></div>
+  </div>
+  <div class="type-card">
+    <div class="type-icon"><p>🔬</p></div>
+    <div class="type-name"><p>专家型 OPC</p></div>
+    <div class="type-tag"><p>科研增强</p></div>
+    <div class="type-crowd"><p>人群：科研单位技术专家</p></div>
+    <div class="type-desc"><p>以专属AI模型赋能科研，一个AI赋能的研究员，可抵一个10人科研小组产出密度。</p></div>
+    <div class="type-metric"><p>衡量：科研产出密度</p></div>
+  </div>
+  <div class="type-card gov">
+    <div class="type-icon"><p>🏛️</p></div>
+    <div class="type-name"><p>政务型 OPC</p></div>
+    <div class="type-tag"><p>治理增强 ★ 今日重点</p></div>
+    <div class="type-crowd"><p>人群：各级政府领导、政策制定者</p></div>
+    <div class="type-desc"><p>将施政理念注入AI，形成专属政务幕僚。深度理解治国理政思路，提供专家级建议。相当于为领导配备虚拟政务团队。</p></div>
+    <div class="type-metric"><p>衡量：决策质量 / 施政效能（而非营收）</p></div>
+  </div>
+  <div class="type-card">
+    <div class="type-icon"><p>🎨</p></div>
+    <div class="type-name"><p>创作型 OPC</p></div>
+    <div class="type-tag"><p>创意增强</p></div>
+    <div class="type-crowd"><p>人群：作家、导演、学者、内容创作者</p></div>
+    <div class="type-desc"><p>以AI构建"个人创作数字工作室"，一人同时承担多重创作角色，极大提升产出密度。</p></div>
+    <div class="type-metric"><p>衡量：作品质量 / 产出密度</p></div>
+  </div>
+</div>
+</body>
+</html>

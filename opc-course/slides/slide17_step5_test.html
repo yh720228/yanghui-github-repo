@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 11pt 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left { display: flex; align-items: center; gap: 12pt; }
+.header-bar { width: 5pt; height: 22pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 17pt; margin: 0; font-weight: bold; }
+.step-badge { background: #D4A017; padding: 4pt 14pt; border-radius: 4pt; }
+.step-badge p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 16pt 30pt 14pt;
+  gap: 16pt;
+}
+.left-col {
+  width: 230pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.test-intro {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+}
+.test-label p { color: #D4A017; font-size: 13pt; font-weight: bold; margin: 0 0 6pt 0; }
+.test-def p { color: #A8C8E8; font-size: 9.5pt; margin: 0 0 10pt 0; line-height: 1.6; }
+.prompt-formula {
+  background: rgba(212,160,23,0.15);
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.pf-title p { color: #D4A017; font-size: 9.5pt; font-weight: bold; margin: 0 0 6pt 0; }
+.pf-parts { display: flex; flex-direction: column; gap: 4pt; }
+.pf-part { display: flex; gap: 8pt; align-items: center; }
+.pf-tag { width: 50pt; background: #1A3A5C; border-radius: 3pt; padding: 2pt 6pt; flex-shrink: 0; }
+.pf-tag p { color: #D4A017; font-size: 7.5pt; margin: 0; text-align: center; }
+.pf-text p { color: #FFFFFF; font-size: 9pt; margin: 0; }
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8pt;
+}
+.prompts-title p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0 0 4pt 0; }
+.prompt-card {
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  border-left: 4pt solid #1A3A5C;
+  display: flex;
+  gap: 10pt;
+  align-items: flex-start;
+}
+.prompt-card.gold { border-left-color: #D4A017; background: #FFFDF0; }
+.pc-level {
+  width: 40pt;
+  flex-shrink: 0;
+}
+.pc-level p { color: #5A7A9A; font-size: 8pt; font-weight: bold; margin: 0; }
+.prompt-card.gold .pc-level p { color: #D4A017; }
+.pc-prompt p { color: #1A3A5C; font-size: 9.5pt; margin: 0 0 3pt 0; line-height: 1.5; font-weight: bold; }
+.prompt-card.gold .pc-prompt p { color: #8A6000; }
+.pc-expect p { color: #8AA0B8; font-size: 8.5pt; margin: 0; line-height: 1.4; }
+.celebrate {
+  background: #1A3A5C;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  text-align: center;
+}
+.celebrate p { color: #FFFFFF; font-size: 11pt; font-weight: bold; margin: 0; }
+.celebrate span { color: #D4A017; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-left">
+    <div class="header-bar"></div>
+    <h1>第五步：首次对话测试——检验您的政务幕僚</h1>
+  </div>
+  <div class="step-badge"><p>实操步骤 5/5</p></div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="test-intro">
+      <div class="test-label"><p>好指令的黄金公式</p></div>
+      <div class="test-def"><p>像给真实幕僚布置任务一样写指令——背景+任务+要求，缺一不可</p></div>
+      <div class="prompt-formula">
+        <div class="pf-title"><p>指令三要素：</p></div>
+        <div class="pf-parts">
+          <div class="pf-part">
+            <div class="pf-tag"><p>背景</p></div>
+            <div class="pf-text"><p>这件事的来龙去脉</p></div>
+          </div>
+          <div class="pf-part">
+            <div class="pf-tag"><p>任务</p></div>
+            <div class="pf-text"><p>你要AI具体做什么</p></div>
+          </div>
+          <div class="pf-part">
+            <div class="pf-tag"><p>要求</p></div>
+            <div class="pf-text"><p>格式、字数、风格限制</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="prompts-title"><p>课堂练习指令（选一个，现在就试）：</p></div>
+    <div class="prompt-card gold">
+      <div class="pc-level"><p>初级练习</p></div>
+      <div>
+        <div class="pc-prompt"><p>"请帮我起草一份关于【衢江区2026年数字经济工作推进情况】的汇报材料提纲，结构要有总体成效、主要做法、存在问题、下步打算四个部分，不超过800字。"</p></div>
+        <div class="pc-expect"><p>预期：30秒内得到完整汇报提纲</p></div>
+      </div>
+    </div>
+    <div class="prompt-card">
+      <div class="pc-level"><p>中级练习</p></div>
+      <div>
+        <div class="pc-prompt"><p>"下周一我要在全区营商环境大会上发言，时长8分钟左右。请帮我撰写一篇以'优化营商环境、激发市场活力'为主题的讲话稿，语气务实、有力，不要空话套话。"</p></div>
+        <div class="pc-expect"><p>预期：1分钟内得到完整讲话稿初稿</p></div>
+      </div>
+    </div>
+    <div class="prompt-card">
+      <div class="pc-level"><p>高级练习</p></div>
+      <div>
+        <div class="pc-prompt"><p>"帮我搜索近期国家和浙江省出台的农村一二三产融合发展相关政策，整理成简报，重点列出对衢江区有参考价值的政策亮点，并给出我区结合自身特点的落实建议。"</p></div>
+        <div class="pc-expect"><p>预期：联网搜索+智能分析+政策建议</p></div>
+      </div>
+    </div>
+    <div class="celebrate">
+      <p>完成以上操作，您已经是一名<span>政务型OPC</span>实践者了！</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

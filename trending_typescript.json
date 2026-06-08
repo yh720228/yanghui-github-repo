@@ -1,0 +1,114 @@
+[
+  {
+    "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.\n教学图表 > 印象图表。将任何代码转换为可探索、搜索和提问的交互式知识图谱。支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "name": "Lum1104/Understand-Anything",
+    "starsToday": 5604,
+    "starsTodayText": "5,604 stars today",
+    "url": "https://github.com/Lum1104/Understand-Anything"
+  },
+  {
+    "desc": "Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local\nClaude Code、Codex、Cursor、OpenCode 和 Hermes Agent 的预索引代码知识图谱——更少的 token，更少的工具调用，100%本地",
+    "name": "colbymchenry/codegraph",
+    "starsToday": 3161,
+    "starsTodayText": "3,161 stars today",
+    "url": "https://github.com/colbymchenry/codegraph"
+  },
+  {
+    "desc": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.\n💖🧸 自托管、你拥有的 Grok 伴侣，一个包含御妻、网络生命灵魂的容器，将它们带到我们的世界，希望达到 Neuro-sama 的高度。支持实时语音聊天、Minecraft、Factorio 游戏。支持 Web / macOS / Windows。",
+    "name": "moeru-ai/airi",
+    "starsToday": 62,
+    "starsTodayText": "62 stars today",
+    "url": "https://github.com/moeru-ai/airi"
+  },
+  {
+    "desc": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+    "name": "garrytan/gstack",
+    "starsToday": 640,
+    "starsTodayText": "640 stars today",
+    "url": "https://github.com/garrytan/gstack"
+  },
+  {
+    "desc": "📨 The ultimate agentic social media scheduling tool 🤖",
+    "name": "gitroomhq/postiz-app",
+    "starsToday": 94,
+    "starsTodayText": "94 stars today",
+    "url": "https://github.com/gitroomhq/postiz-app"
+  },
+  {
+    "desc": "very good whiteboard infinite canvas SDK",
+    "name": "tldraw/tldraw",
+    "starsToday": 88,
+    "starsTodayText": "88 stars today",
+    "url": "https://github.com/tldraw/tldraw"
+  },
+  {
+    "desc": "The open alternative to Salesforce, designed for AI.",
+    "name": "twentyhq/twenty",
+    "starsToday": 231,
+    "starsTodayText": "231 stars today",
+    "url": "https://github.com/twentyhq/twenty"
+  },
+  {
+    "desc": "CADAM is the open source text-to-CAD web application",
+    "name": "Adam-CAD/CADAM",
+    "starsToday": 91,
+    "starsTodayText": "91 stars today",
+    "url": "https://github.com/Adam-CAD/CADAM"
+  },
+  {
+    "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+    "name": "Stirling-Tools/Stirling-PDF",
+    "starsToday": 188,
+    "starsTodayText": "188 stars today",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+  },
+  {
+    "desc": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+    "name": "multica-ai/multica",
+    "starsToday": 687,
+    "starsTodayText": "687 stars today",
+    "url": "https://github.com/multica-ai/multica"
+  },
+  {
+    "desc": "Generate code from the terminal!",
+    "name": "CodebuffAI/codebuff",
+    "starsToday": 112,
+    "starsTodayText": "112 stars today",
+    "url": "https://github.com/CodebuffAI/codebuff"
+  },
+  {
+    "desc": "Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, Decktopus Alternative)",
+    "name": "presenton/presenton",
+    "starsToday": 145,
+    "starsTodayText": "145 stars today",
+    "url": "https://github.com/presenton/presenton"
+  },
+  {
+    "desc": "Open Brain — The infrastructure layer for your thinking. One database, one AI gateway, one chat channel — any AI plugs in. No middleware, no SaaS.",
+    "name": "NateBJones-Projects/OB1",
+    "starsToday": 25,
+    "starsTodayText": "25 stars today",
+    "url": "https://github.com/NateBJones-Projects/OB1"
+  },
+  {
+    "desc": "An autonomous agent for deep financial research",
+    "name": "virattt/dexter",
+    "starsToday": 106,
+    "starsTodayText": "106 stars today",
+    "url": "https://github.com/virattt/dexter"
+  },
+  {
+    "desc": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
+    "name": "earendil-works/pi",
+    "starsToday": 762,
+    "starsTodayText": "762 stars today",
+    "url": "https://github.com/earendil-works/pi"
+  },
+  {
+    "desc": "High performance self-hosted photo and video management solution.",
+    "name": "immich-app/immich",
+    "starsToday": 237,
+    "starsTodayText": "237 stars today",
+    "url": "https://github.com/immich-app/immich"
+  }
+]

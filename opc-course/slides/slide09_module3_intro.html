@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #1A3A5C; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1A3A5C;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+}
+.left-panel {
+  width: 220pt;
+  height: 405pt;
+  background: #D4A017;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30pt 24pt;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.mod-num p {
+  color: #1A3A5C;
+  font-size: 60pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1;
+  opacity: 0.3;
+}
+.mod-label p {
+  color: #1A3A5C;
+  font-size: 10pt;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0 0 10pt 0;
+}
+.mod-title p {
+  color: #1A3A5C;
+  font-size: 18pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.4;
+}
+.right-panel {
+  flex: 1;
+  padding: 30pt 36pt;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.core-def {
+  background: rgba(212,160,23,0.15);
+  border-left: 4pt solid #D4A017;
+  padding: 14pt 18pt;
+  border-radius: 0 6pt 6pt 0;
+  margin-bottom: 20pt;
+}
+.core-def p {
+  color: #FFFFFF;
+  font-size: 14pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.7;
+}
+.core-def span { color: #D4A017; }
+.compare-row {
+  display: flex;
+  gap: 14pt;
+}
+.cmp-box {
+  flex: 1;
+  background: rgba(255,255,255,0.08);
+  border-radius: 6pt;
+  padding: 12pt 14pt;
+}
+.cmp-title p {
+  color: #A8C8E8;
+  font-size: 9pt;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0 0 8pt 0;
+  text-transform: uppercase;
+}
+.cmp-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8pt;
+  margin-bottom: 6pt;
+}
+.cmp-dot { width: 6pt; height: 6pt; border-radius: 50%; background: #5A8AB0; margin-top: 4pt; flex-shrink: 0; }
+.cmp-box.gold .cmp-dot { background: #D4A017; }
+.cmp-text p { color: #C8D8E8; font-size: 10pt; margin: 0; line-height: 1.4; }
+.cmp-box.gold .cmp-text p { color: #FFE88A; }
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <div class="mod-num"><p>03</p></div>
+  <div class="mod-label"><p>MODULE</p></div>
+  <div class="mod-title"><p>政务OPC<br>——<br>从商业<br>逻辑到<br>治理增效</p></div>
+</div>
+<div class="right-panel">
+  <div class="core-def">
+    <p>政务OPC核心定义：<br>一个干部，借助<span>AI数字幕僚</span>，<br>能够完成<span>一支团队的工作</span>。</p>
+  </div>
+  <div class="compare-row">
+    <div class="cmp-box">
+      <div class="cmp-title"><p>商业OPC（创业者）</p></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>目标：营收与市场份额</p></div></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>场景：产品开发、市场营销</p></div></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>衡量：GMV、利润率</p></div></div>
+    </div>
+    <div class="cmp-box gold">
+      <div class="cmp-title"><p>政务OPC（领导干部）★</p></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>目标：施政效能与决策质量</p></div></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>场景：政策研究、文件起草、调研分析</p></div></div>
+      <div class="cmp-item"><div class="cmp-dot"></div><div class="cmp-text"><p>衡量：治理成效、群众满意度</p></div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

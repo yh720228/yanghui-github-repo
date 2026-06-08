@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 13pt 30pt;
+  display: flex;
+  align-items: center;
+  gap: 12pt;
+}
+.header-bar { width: 5pt; height: 24pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 18pt; margin: 0; font-weight: bold; }
+.header p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 18pt 30pt 16pt;
+  gap: 16pt;
+  align-items: stretch;
+}
+.analogy-col {
+  width: 200pt;
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 16pt 14pt;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.analogy-title p {
+  color: #D4A017;
+  font-size: 10pt;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0 0 12pt 0;
+  text-align: center;
+}
+.analogy-item {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+  margin-bottom: 10pt;
+  background: rgba(255,255,255,0.07);
+  padding: 8pt 10pt;
+  border-radius: 4pt;
+}
+.a-tech {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40pt;
+  flex-shrink: 0;
+}
+.a-tech p { color: #FFFFFF; font-size: 9pt; font-weight: bold; margin: 0; text-align: center; }
+.a-label { width: 14pt; text-align: center; flex-shrink: 0; }
+.a-label p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.a-gov p { color: #A8C8E8; font-size: 9.5pt; margin: 0; line-height: 1.4; }
+.a-gov span { color: #D4A017; }
+.components-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.comp-title p {
+  color: #1A3A5C;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 4pt 0;
+}
+.comp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8pt;
+  flex: 1;
+}
+.comp-card {
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  display: flex;
+  align-items: stretch;
+  gap: 12pt;
+  flex: 1;
+}
+.comp-label {
+  width: 60pt;
+  background: #1A3A5C;
+  border-radius: 4pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.comp-label p {
+  color: #D4A017;
+  font-size: 12pt;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+.comp-card.skills .comp-label { background: #D4A017; }
+.comp-card.skills .comp-label p { color: #1A3A5C; }
+.comp-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.comp-name p {
+  color: #1A3A5C;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 3pt 0;
+}
+.comp-func p {
+  color: #5A7A9A;
+  font-size: 9.5pt;
+  margin: 0 0 3pt 0;
+}
+.comp-example p {
+  color: #D4A017;
+  font-size: 9pt;
+  margin: 0;
+  font-weight: bold;
+}
+.comp-analogy p {
+  color: #8AA0B8;
+  font-size: 9pt;
+  margin: 0;
+  font-style: italic;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <div>
+    <h1>AI智能体三大核心机制：读懂这三样，你就是AI达人</h1>
+    <p>SOUL · MEMORY · SKILLS——政务幕僚的三个灵魂</p>
+  </div>
+</div>
+<div class="body">
+  <div class="analogy-col">
+    <div class="analogy-title"><p>类比理解（政务语境）</p></div>
+    <div class="analogy-item">
+      <div class="a-tech"><p>SOUL</p></div>
+      <div class="a-label"><p>=</p></div>
+      <div class="a-gov"><p><span>岗位说明书</span><br>定义这位幕僚是谁、为谁服务、什么风格</p></div>
+    </div>
+    <div class="analogy-item">
+      <div class="a-tech"><p>MEMORY</p></div>
+      <div class="a-label"><p>=</p></div>
+      <div class="a-gov"><p><span>专属笔记本</span><br>记录您的偏好、常用数据、年度目标</p></div>
+    </div>
+    <div class="analogy-item">
+      <div class="a-tech"><p>SKILLS</p></div>
+      <div class="a-label"><p>=</p></div>
+      <div class="a-gov"><p><span>技能工具箱</span><br>搜网、读文件、发邮件、写PPT……</p></div>
+    </div>
+    <div class="analogy-item">
+      <div class="a-tech"><p>PROMPT</p></div>
+      <div class="a-label"><p>=</p></div>
+      <div class="a-gov"><p><span>您的指令</span><br>像给秘书下达工作任务一样自然交流</p></div>
+    </div>
+  </div>
+  <div class="components-col">
+    <div class="comp-title"><p>三大核心组件详解：</p></div>
+    <div class="comp-cards">
+      <div class="comp-card">
+        <div class="comp-label"><p>SOUL</p></div>
+        <div class="comp-content">
+          <div class="comp-name"><p>身份定义（灵魂）</p></div>
+          <div class="comp-func"><p>告诉AI它是谁——名字、角色、性格、服务对象、输出风格</p></div>
+          <div class="comp-example"><p>示例："你是衢江区政务幕僚，协助区长梳理政策、起草文件，风格严谨简洁……"</p></div>
+        </div>
+      </div>
+      <div class="comp-card">
+        <div class="comp-label"><p>MEMORY</p></div>
+        <div class="comp-content">
+          <div class="comp-name"><p>记忆系统（大脑）</p></div>
+          <div class="comp-func"><p>注入您的专属知识：衢江区情、年度工作重点、常用政策文件、个人工作风格偏好</p></div>
+          <div class="comp-example"><p>示例：区情摘要、2026年十大重点工程、常用数据口径、公文写作规范……</p></div>
+        </div>
+      </div>
+      <div class="comp-card skills">
+        <div class="comp-label"><p>SKILLS</p></div>
+        <div class="comp-content">
+          <div class="comp-name"><p>工具能力（手脚）</p></div>
+          <div class="comp-func"><p>赋予AI使用工具的能力——联网搜索、读取文件、发送邮件、生成文档、日程管理</p></div>
+          <div class="comp-example"><p>示例：搜最新政策 / 读取今日新闻 / 生成Word公文 / 发会议通知……</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

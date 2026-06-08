@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 13pt 30pt;
+  display: flex;
+  align-items: center;
+  gap: 12pt;
+}
+.header-bar { width: 5pt; height: 24pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 18pt; margin: 0; font-weight: bold; }
+.header p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 18pt 30pt 16pt;
+  gap: 16pt;
+}
+.left-col {
+  width: 280pt;
+  display: flex;
+  flex-direction: column;
+  gap: 12pt;
+}
+.hacr-box {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 18pt 20pt;
+}
+.hacr-title p {
+  color: #A8C8E8;
+  font-size: 9.5pt;
+  margin: 0 0 6pt 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hacr-num p {
+  color: #D4A017;
+  font-size: 34pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1;
+}
+.hacr-desc p {
+  color: #FFFFFF;
+  font-size: 10pt;
+  margin: 6pt 0 0 0;
+  line-height: 1.6;
+}
+.leverage-row {
+  display: flex;
+  gap: 10pt;
+}
+.lev-box {
+  flex: 1;
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 12pt 10pt;
+  text-align: center;
+  border-bottom: 3pt solid #1A3A5C;
+}
+.lev-num p {
+  color: #1A3A5C;
+  font-size: 22pt;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+.lev-num span { color: #D4A017; }
+.lev-label p {
+  color: #5A7A9A;
+  font-size: 8.5pt;
+  margin: 0;
+  text-align: center;
+  line-height: 1.4;
+}
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.insight-title p {
+  color: #1A3A5C;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 8pt 0;
+}
+.insight-item {
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  display: flex;
+  align-items: flex-start;
+  gap: 10pt;
+}
+.ins-icon p { font-size: 14pt; margin: 0; flex-shrink: 0; }
+.ins-text p {
+  color: #2A4A6A;
+  font-size: 10pt;
+  margin: 0;
+  line-height: 1.5;
+}
+.ins-text span { color: #D4A017; font-weight: bold; }
+.source-note p {
+  color: #8AA0B8;
+  font-size: 8pt;
+  margin: 4pt 0 0 0;
+  text-align: right;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <div>
+    <h1>数据说话：AI对个体效能的真实放大</h1>
+    <p>来源：Honghub 2026 Q1《一人公司OPC洞察报告》· 1500+ 问卷样本</p>
+  </div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="hacr-box">
+      <div class="hacr-title"><p>HACR 人机成本比（2026基准值）</p></div>
+      <div class="hacr-num"><p>0.014</p></div>
+      <div class="hacr-desc"><p>月付约 ¥280 AI费用 → 获得相当于<br><b>0.73 个全职工程师</b>的等效产出<br>杠杆率高达 <b>72 倍</b></p></div>
+    </div>
+    <div class="leverage-row">
+      <div class="lev-box">
+        <div class="lev-num"><p>72<span>×</span></p></div>
+        <div class="lev-label"><p>个人能力<br>杠杆率</p></div>
+      </div>
+      <div class="lev-box">
+        <div class="lev-num"><p>75<span>%</span></p></div>
+        <div class="lev-label"><p>非技术背景<br>成功创业</p></div>
+      </div>
+      <div class="lev-box">
+        <div class="lev-num"><p>20<span>%</span></p></div>
+        <div class="lev-label"><p>入社区后<br>调整方向</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="insight-title"><p>对政务干部的启示：</p></div>
+    <div class="insight-item">
+      <div class="ins-icon"><p>💡</p></div>
+      <div class="ins-text"><p>您每月投入<span> 几百元 </span>AI使用费，即可获得相当于<span>一位专业文秘助手</span>的全天候服务能力。</p></div>
+    </div>
+    <div class="insight-item">
+      <div class="ins-icon"><p>📊</p></div>
+      <div class="ins-text"><p>75%的OPC创始人<span>没有技术背景</span>——和大多数领导干部一样。AI的"易"字，就是为你设计的。</p></div>
+    </div>
+    <div class="insight-item">
+      <div class="ins-icon"><p>🏛️</p></div>
+      <div class="ins-text"><p>政务OPC的衡量标准不是营收，而是<span>决策质量与施政效能</span>——这恰恰是领导干部最核心的KPI。</p></div>
+    </div>
+    <div class="insight-item">
+      <div class="ins-icon"><p>🌟</p></div>
+      <div class="ins-text"><p>杨辉是全国首位将<span>政务干部纳入OPC范畴</span>的倡导者。衢江区，可以成为政务OPC的先行地。</p></div>
+    </div>
+    <div class="source-note"><p>数据来源：《2026一人公司OPC洞察报告：重力、杠杆与进化》Honghub</p></div>
+  </div>
+</div>
+</body>
+</html>

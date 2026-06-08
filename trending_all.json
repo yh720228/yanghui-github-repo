@@ -1,0 +1,121 @@
+[
+  {
+    "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.\n教学图表 > 印象图表。将任何代码转换为可探索、搜索和提问的交互式知识图谱。支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "name": "Lum1104/Understand-Anything",
+    "starsToday": 5604,
+    "starsTodayText": "5,604 stars today",
+    "url": "https://github.com/Lum1104/Understand-Anything"
+  },
+  {
+    "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork\n主要用于知识工作者在 Claude Cowork 中使用的插件开源仓库",
+    "name": "anthropics/knowledge-work-plugins",
+    "starsToday": 1441,
+    "starsTodayText": "1,441 stars today",
+    "url": "https://github.com/anthropics/knowledge-work-plugins"
+  },
+  {
+    "desc": "Learn it. Build it. Ship it for others.\n学习它。构建它。为他人发布它。",
+    "name": "rohitg00/ai-engineering-from-scratch",
+    "starsToday": 3154,
+    "starsTodayText": "3,154 stars today",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+  },
+  {
+    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "name": "affaan-m/ECC",
+    "starsToday": 2025,
+    "starsTodayText": "2,025 stars today",
+    "url": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "desc": "754 structured cybersecurity skills for AI agents · Mapped to 5 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND & NIST AI RMF · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 26 security domains · Apache 2.0\n为 AI 代理提供 754 项结构化网络安全技能·映射到 5 个框架：MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND & NIST AI RMF·符合 agentskills.io 标准·兼容 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 及 20+平台·涵盖 26 个安全领域·Apache 2.0 许可",
+    "name": "mukul975/Anthropic-Cybersecurity-Skills",
+    "starsToday": 1004,
+    "starsTodayText": "1,004 stars today",
+    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills"
+  },
+  {
+    "desc": "Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+    "name": "colbymchenry/codegraph",
+    "starsToday": 3161,
+    "starsTodayText": "3,161 stars today",
+    "url": "https://github.com/colbymchenry/codegraph"
+  },
+  {
+    "desc": "Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents",
+    "name": "manaflow-ai/cmux",
+    "starsToday": 603,
+    "starsTodayText": "603 stars today",
+    "url": "https://github.com/manaflow-ai/cmux"
+  },
+  {
+    "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "name": "multica-ai/andrej-karpathy-skills",
+    "starsToday": 2749,
+    "starsTodayText": "2,749 stars today",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
+  },
+  {
+    "desc": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
+    "name": "Fincept-Corporation/FinceptTerminal",
+    "starsToday": 317,
+    "starsTodayText": "317 stars today",
+    "url": "https://github.com/Fincept-Corporation/FinceptTerminal"
+  },
+  {
+    "desc": "A community-supported supercharged document management system: scan, index and archive all your documents",
+    "name": "paperless-ngx/paperless-ngx",
+    "starsToday": 176,
+    "starsTodayText": "176 stars today",
+    "url": "https://github.com/paperless-ngx/paperless-ngx"
+  },
+  {
+    "desc": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+    "name": "anthropics/claude-cookbooks",
+    "starsToday": 141,
+    "starsTodayText": "141 stars today",
+    "url": "https://github.com/anthropics/claude-cookbooks"
+  },
+  {
+    "desc": "Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop",
+    "name": "Leonxlnx/taste-skill",
+    "starsToday": 264,
+    "starsTodayText": "264 stars today",
+    "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+    "desc": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
+    "name": "moeru-ai/airi",
+    "starsToday": 62,
+    "starsTodayText": "62 stars today",
+    "url": "https://github.com/moeru-ai/airi"
+  },
+  {
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "name": "shiyu-coder/Kronos",
+    "starsToday": 245,
+    "starsTodayText": "245 stars today",
+    "url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+    "desc": "Curated list of the best free apps for PC and mobile",
+    "name": "Axorax/awesome-free-apps",
+    "starsToday": 192,
+    "starsTodayText": "192 stars today",
+    "url": "https://github.com/Axorax/awesome-free-apps"
+  },
+  {
+    "desc": "A skill file for removing AI tells from prose",
+    "name": "hardikpandya/stop-slop",
+    "starsToday": 345,
+    "starsTodayText": "345 stars today",
+    "url": "https://github.com/hardikpandya/stop-slop"
+  },
+  {
+    "desc": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+    "name": "garrytan/gstack",
+    "starsToday": 640,
+    "starsTodayText": "640 stars today",
+    "url": "https://github.com/garrytan/gstack"
+  }
+]

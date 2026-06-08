@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 13pt 30pt;
+  display: flex;
+  align-items: center;
+  gap: 12pt;
+}
+.header-bar { width: 5pt; height: 24pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 18pt; margin: 0; font-weight: bold; }
+.header p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 18pt 30pt 16pt;
+  gap: 16pt;
+}
+.golden-rule {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 16pt 18pt;
+  width: 220pt;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.gr-title p { color: #D4A017; font-size: 12pt; font-weight: bold; margin: 0 0 12pt 0; }
+.rule-item {
+  display: flex;
+  gap: 10pt;
+  margin-bottom: 10pt;
+  align-items: flex-start;
+}
+.rule-num {
+  width: 20pt;
+  height: 20pt;
+  background: #D4A017;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.rule-num p { color: #1A3A5C; font-size: 9pt; font-weight: bold; margin: 0; text-align: center; }
+.rule-text p { color: #FFFFFF; font-size: 10pt; margin: 0; line-height: 1.5; }
+.rule-text span { color: #D4A017; font-weight: bold; }
+.checks-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.checks-title p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0 0 4pt 0; }
+.check-table {
+  background: #FFFFFF;
+  border-radius: 8pt;
+  overflow: hidden;
+  flex: 1;
+}
+.table-header {
+  display: flex;
+  background: #1A3A5C;
+  padding: 8pt 14pt;
+}
+.th { color: #D4A017; font-size: 9.5pt; font-weight: bold; }
+.th.col1 { width: 120pt; }
+.th.col2 { flex: 1; }
+.th.col3 { width: 80pt; }
+.table-row {
+  display: flex;
+  padding: 8pt 14pt;
+  border-bottom: 1pt solid #F0F4F8;
+  align-items: center;
+}
+.table-row:last-child { border-bottom: none; }
+.table-row.warn { background: #FFF9E6; }
+.td { font-size: 9.5pt; color: #2A4A6A; }
+.td.col1 { width: 120pt; font-weight: bold; }
+.td.col2 { flex: 1; color: #5A7A9A; }
+.td.col3 { width: 80pt; text-align: center; }
+.td.col3.red { color: #C0392B; font-weight: bold; }
+.td.col3.green { color: #27AE60; font-weight: bold; }
+.td.col3.yellow { color: #E67E22; font-weight: bold; }
+.workflow-box {
+  background: #E8F5E9;
+  border-left: 3pt solid #27AE60;
+  padding: 10pt 14pt;
+  border-radius: 0 6pt 6pt 0;
+}
+.workflow-box p { color: #1A5C2A; font-size: 10pt; margin: 0; line-height: 1.6; }
+.workflow-box span { font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <div>
+    <h1>模块五：安全规范——守住底线，放心用AI</h1>
+    <p>建立"AI初稿—人工复核—正式定稿"的安全使用闭环</p>
+  </div>
+</div>
+<div class="body">
+  <div class="golden-rule">
+    <div class="gr-title"><p>使用AI的黄金铁律</p></div>
+    <div class="rule-item">
+      <div class="rule-num"><p>1</p></div>
+      <div class="rule-text"><p>AI输出 = <span>工作草稿</span><br>所有内容必须经您审核才能发出</p></div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-num"><p>2</p></div>
+      <div class="rule-text"><p><span>绝不输入涉密信息</span><br>内部文件、敏感数据请勿上传</p></div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-num"><p>3</p></div>
+      <div class="rule-text"><p>数字、人名、文号<span>必须核查</span><br>AI可能产生"一本正经的错误"</p></div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-num"><p>4</p></div>
+      <div class="rule-text"><p>政治立场由<span>您来把控</span><br>AI无法判断敏感政治边界</p></div>
+    </div>
+  </div>
+  <div class="checks-col">
+    <div class="checks-title"><p>发出前必查清单（每次使用AI起草材料都要过一遍）：</p></div>
+    <div class="check-table">
+      <div class="table-header">
+        <div class="th col1">校验项目</div>
+        <div class="th col2">具体检查内容</div>
+        <div class="th col3">风险级别</div>
+      </div>
+      <div class="table-row warn">
+        <div class="td col1">政策依据文号</div>
+        <div class="td col2">文件字号、发文年份、条款编号是否准确</div>
+        <div class="td col3 red">高风险</div>
+      </div>
+      <div class="table-row warn">
+        <div class="td col1">关键数字数据</div>
+        <div class="td col2">GDP、人口、面积、项目金额等核心数字</div>
+        <div class="td col3 red">高风险</div>
+      </div>
+      <div class="table-row">
+        <div class="td col1">人名职务</div>
+        <div class="td col2">领导姓名、职务级别是否准确</div>
+        <div class="td col3 yellow">中风险</div>
+      </div>
+      <div class="table-row">
+        <div class="td col1">时间节点</div>
+        <div class="td col2">日期、历史事件时间线是否正确</div>
+        <div class="td col3 yellow">中风险</div>
+      </div>
+      <div class="table-row">
+        <div class="td col1">政治表述</div>
+        <div class="td col2">重要政治表述是否符合当前精神</div>
+        <div class="td col3 red">高风险</div>
+      </div>
+      <div class="table-row">
+        <div class="td col1">格式规范</div>
+        <div class="td col2">公文格式、标题层级是否符合规定</div>
+        <div class="td col3 green">低风险</div>
+      </div>
+    </div>
+    <div class="workflow-box">
+      <p>安全使用闭环：<span>AI生成初稿</span> → <span>人工逐项核查</span> → <span>领导审定</span> → <span>正式发出</span></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

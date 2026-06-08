@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 11pt 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left { display: flex; align-items: center; gap: 12pt; }
+.header-bar { width: 5pt; height: 22pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 17pt; margin: 0; font-weight: bold; }
+.step-badge { background: #D4A017; padding: 4pt 14pt; border-radius: 4pt; }
+.step-badge p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 16pt 30pt 14pt;
+  gap: 16pt;
+}
+.left-col {
+  width: 220pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.soul-intro {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+}
+.soul-label p {
+  color: #D4A017;
+  font-size: 13pt;
+  font-weight: bold;
+  margin: 0 0 6pt 0;
+}
+.soul-def p {
+  color: #A8C8E8;
+  font-size: 9.5pt;
+  margin: 0 0 8pt 0;
+  line-height: 1.6;
+}
+.soul-key-items { display: flex; flex-direction: column; gap: 4pt; }
+.key-row { display: flex; gap: 8pt; align-items: center; }
+.key-dot { width: 6pt; height: 6pt; background: #D4A017; border-radius: 50%; flex-shrink: 0; }
+.key-text p { color: #FFFFFF; font-size: 9pt; margin: 0; }
+.tip-box {
+  background: #FFF9E6;
+  border: 1pt solid #D4A017;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.tip-box p { color: #8A6000; font-size: 9pt; margin: 0; line-height: 1.6; font-weight: bold; }
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.template-title p {
+  color: #1A3A5C;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 4pt 0;
+}
+.template-box {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+  flex: 1;
+  border-left: 4pt solid #D4A017;
+}
+.template-header {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+  margin-bottom: 10pt;
+}
+.template-header p {
+  color: #D4A017;
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 0;
+}
+.template-content p {
+  color: #E8F0F8;
+  font-size: 10pt;
+  margin: 0;
+  line-height: 1.8;
+  font-family: 'Courier New', monospace;
+}
+.template-content span { color: #FFE88A; font-weight: bold; }
+.fill-hint {
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  border-left: 3pt solid #5A8AB0;
+}
+.fill-hint p { color: #2A4A6A; font-size: 9.5pt; margin: 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-left">
+    <div class="header-bar"></div>
+    <h1>第二步：配置 SOUL——给幕僚一个清晰的身份</h1>
+  </div>
+  <div class="step-badge"><p>实操步骤 2/5</p></div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="soul-intro">
+      <div class="soul-label"><p>SOUL = 岗位说明书</p></div>
+      <div class="soul-def"><p>告诉AI：它叫什么名字、服务谁、擅长什么、用什么风格说话</p></div>
+      <div class="soul-key-items">
+        <div class="key-row"><div class="key-dot"></div><div class="key-text"><p>名称：政务幕僚的"职称"</p></div></div>
+        <div class="key-row"><div class="key-dot"></div><div class="key-text"><p>角色：为谁服务、什么职能</p></div></div>
+        <div class="key-row"><div class="key-dot"></div><div class="key-text"><p>风格：严谨/务实/简洁/权威</p></div></div>
+        <div class="key-row"><div class="key-dot"></div><div class="key-text"><p>边界：什么能做/什么不能做</p></div></div>
+        <div class="key-row"><div class="key-dot"></div><div class="key-text"><p>语言：公文体/口语体/两用</p></div></div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <p>关键原则：<br>描述越具体 = 输出越精准<br>模糊的指令只能得到模糊的结果</p>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="template-title"><p>可直接复制使用的SOUL配置模板：</p></div>
+    <div class="template-box">
+      <div class="template-header"><p>政务幕僚 · SOUL配置（点击复制到Accio Work）</p></div>
+      <div class="template-content">
+        <p>你是<span>【领导姓名】</span>的专属政务幕僚，</p>
+        <p>服务于浙江省衢州市衢江区<span>【所在单位/职务】</span>。</p>
+        <p></p>
+        <p>你的核心职能是：</p>
+        <p>1. 起草政府文件、讲话稿、调研报告的<span>专业初稿</span></p>
+        <p>2. 快速检索和摘要<span>政策法规及上级精神</span></p>
+        <p>3. 协助<span>梳理工作思路</span>、整理会议要点</p>
+        <p>4. 用<span>严谨、简洁、务实</span>的公文语言输出</p>
+        <p></p>
+        <p>注意：你提供的所有内容均为<span>初稿建议</span>，</p>
+        <p>最终决策和审核由领导本人完成。</p>
+      </div>
+    </div>
+    <div class="fill-hint">
+      <p>操作：在Accio Work"新建智能体"→"系统提示词"中，将上方内容粘贴进去，替换黄色部分为您的真实信息，保存即可。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

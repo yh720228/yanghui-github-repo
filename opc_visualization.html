@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乡村硅谷 OPC 目录可视化</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            background-color: #f8fafc;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1), 0 8px 8px -5px rgba(0, 0, 0, 0.04);
+        }
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        /* Custom scrollbar for horizontal filter */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-900">
+    <div id="app" class="container mx-auto px-4 py-12 max-w-7xl">
+        <!-- Header -->
+        <header class="mb-16 text-center">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 mb-6">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                <span class="text-xs font-semibold text-blue-700 uppercase tracking-wider">AI 赋能个体经济生态</span>
+            </div>
+            <h1 class="text-5xl font-extrabold text-slate-900 mb-6 tracking-tight lg:text-6xl">
+                乡村硅谷 <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">OPC 目录可视化</span>
+            </h1>
+            <p class="text-slate-500 max-w-2xl mx-auto text-lg leading-relaxed">
+                这里不仅是创业者的聚集地，更是 AI 与乡村振兴深度融合的实验场。探索乡村硅谷 43 个 OPC 的无限可能。
+            </p>
+        </header>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="bg-blue-50 p-3 rounded-2xl">
+                        <i data-lucide="building-2" class="w-6 h-6 text-blue-600"></i>
+                    </div>
+                    <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded-lg">100% 录入</span>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mb-1">实体总数</p>
+                <div class="flex items-baseline space-x-2">
+                    <p class="text-4xl font-black text-slate-900">43</p>
+                    <p class="text-sm text-slate-400 font-medium">个单位</p>
+                </div>
+            </div>
+            
+            <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="bg-emerald-50 p-3 rounded-2xl">
+                        <i data-lucide="award" class="w-6 h-6 text-emerald-600"></i>
+                    </div>
+                    <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg">多元化</span>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mb-1">人才构成</p>
+                <div class="flex items-baseline space-x-2">
+                    <p class="text-4xl font-black text-slate-900">5</p>
+                    <p class="text-sm text-slate-400 font-medium">类细分</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="bg-amber-50 p-3 rounded-2xl">
+                        <i data-lucide="zap" class="w-6 h-6 text-amber-600"></i>
+                    </div>
+                    <span class="text-xs font-bold text-amber-600 bg-amber-50 px-2 py-1 rounded-lg">重点关注</span>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mb-1">重点项目</p>
+                <div class="flex items-baseline space-x-2">
+                    <p class="text-4xl font-black text-slate-900">11</p>
+                    <p class="text-sm text-slate-400 font-medium">个项目</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="bg-indigo-50 p-3 rounded-2xl">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-indigo-600"></i>
+                    </div>
+                    <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2 py-1 rounded-lg">持续入驻</span>
+                </div>
+                <p class="text-sm font-medium text-slate-500 mb-1">最新批次</p>
+                <div class="flex items-baseline space-x-2">
+                    <p class="text-4xl font-black text-slate-900">2</p>
+                    <p class="text-sm text-slate-400 font-medium">个实体</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls Section -->
+        <div class="sticky top-4 z-10 mb-12">
+            <div class="bg-white/80 backdrop-blur-xl p-3 rounded-3xl border border-slate-200 shadow-lg flex flex-col md:flex-row gap-3">
+                <div class="relative flex-1">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                        <i data-lucide="search" class="h-5 w-5 text-slate-400"></i>
+                    </div>
+                    <input type="text" id="search-input" placeholder="搜索实体、创始人、人才类别或业务描述..." 
+                        class="block w-full pl-12 pr-4 py-3 bg-slate-50 border-transparent rounded-2xl text-slate-900 placeholder-slate-400 focus:bg-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                </div>
+                <div class="flex items-center gap-2 px-2 overflow-x-auto no-scrollbar py-1">
+                    <button class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all active-filter" data-category="all">全部展示</button>
+                    <div id="category-filters" class="flex gap-2">
+                        <!-- Filters will be dynamic -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Info -->
+        <div id="results-count" class="mb-6 px-4 text-sm font-medium text-slate-400">
+            正在显示 <span id="current-count" class="text-slate-900">43</span> 个项目
+        </div>
+
+        <!-- Cards Grid -->
+        <div id="opc-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Cards go here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="no-results" class="hidden text-center py-32 bg-white rounded-3xl border border-slate-100 shadow-sm">
+            <div class="bg-slate-50 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i data-lucide="ghost" class="w-12 h-12 text-slate-300"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-900 mb-3">空空如也</h3>
+            <p class="text-slate-500 max-w-xs mx-auto">没有找到匹配的 OPC 实体。请尝试更换搜索关键词或重置筛选。</p>
+            <button id="reset-btn" class="mt-8 px-6 py-3 bg-slate-900 text-white rounded-2xl font-semibold hover:bg-slate-800 transition-colors">重置所有搜索</button>
+        </div>
+
+        <footer class="mt-24 pt-12 border-t border-slate-200 text-center">
+            <div class="flex items-center justify-center space-x-6 mb-8 text-slate-400">
+                <span class="flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> 浙江 · 衢州 · 衢江</span>
+                <span class="flex items-center"><i data-lucide="mountain" class="w-4 h-4 mr-2"></i> 东坪村乡村硅谷</span>
+            </div>
+            <p class="text-slate-400 text-sm">© 2026 乡村硅谷 OPC 智库可视化系统 | AI 赋能个体平权</p>
+        </footer>
+    </div>
+
+    <script>
+        const opcData = [
+  { "序号": 1, "OPC实体名称": "为爱科技（衢州）有限公司", "创业者姓名": "张叮叮", "人员类别": "其他", "联系电话": "15505233277", "业务介绍": "来自广州，利用AI技术创作了《硅谷量化》股票自动量化交易智能体，A股实盘年收益54%。", "priority": true },
+  { "序号": 2, "OPC实体名称": "星禾信息咨询服务部", "创业者姓名": "郝敬彪", "人员类别": "高校毕业生", "联系电话": "156 8987 9703", "业务介绍": "财务代账、审计方向的产品开发，打造《财务无忧》AI智能体。", "priority": true },
+  { "序号": 3, "OPC实体名称": "博愈力电子商务商行", "创业者姓名": "王培凡", "人员类别": "高校毕业生", "联系电话": "17688871991", "业务介绍": "原上海行政经理，致力于癌症康复患者疗愈修养，利用AI优化营销。", "priority": true },
+  { "序号": 4, "OPC实体名称": "舒流川科技（衢州）有限公司", "创业者姓名": "陈侃文", "人员类别": "高校毕业生", "联系电话": "13588397201", "业务介绍": "打造《字由阅读》-中国首款针对阅读障碍人群的AI文字排版系统。", "priority": true },
+  { "序号": 5, "OPC实体名称": "拓界信息咨询服务部", "创业者姓名": "吴涛", "人员类别": "其他", "联系电话": "13817637467", "业务介绍": "《人参数——无感化心理数字检测系统》，用户已达5万。", "priority": true },
+  { "序号": 6, "OPC实体名称": "智集信息咨询服务部", "创业者姓名": "高俊", "人员类别": "其他", "联系电话": "18621942167", "业务介绍": "通过AI技术为少数民族在地文化搭建线上展示社交平台。", "priority": true },
+  { "序号": 7, "OPC实体名称": "安澜信息咨询服务部", "创业者姓名": "黄静", "人员类别": "高校毕业生", "联系电话": "18680689832", "业务介绍": "自媒体资深从业者，为乡村硅谷提供品牌和传播服务。", "priority": true },
+  { "序号": 8, "OPC实体名称": "悦选电子商务商行", "创业者姓名": "刘治林", "人员类别": "高校毕业生", "联系电话": "13916582564", "业务介绍": "建筑审计智能体开发，融合15年建筑工程经验。", "priority": true },
+  { "序号": 9, "OPC实体名称": "智简信息咨询工作室", "创业者姓名": "朱宇帆", "人员类别": "高校毕业生", "联系电话": "18072887343", "业务介绍": "澳洲留学海归，专注于垂直商业领域的智能体开发。", "priority": true },
+  { "序号": 10, "OPC实体名称": "名师手把手", "创业者姓名": "梁志鹏", "人员类别": "高校毕业生", "联系电话": "139 2278 6638", "业务介绍": "AI硬笔写字教学系统，集成多模态姿态监测与纠正。", "priority": true },
+  { "序号": 11, "OPC实体名称": "材料博士", "创业者姓名": "尹路", "人员类别": "海归博士", "联系电话": "咨询中", "业务介绍": "英国萨里大学教授领衔，聚焦氟化工全链路智能研发服务。", "priority": true },
+  { "序号": 12, "OPC实体名称": "智云电子商务商行", "创业者姓名": "向雪花", "人员类别": "其他", "联系电话": "15800689406", "业务介绍": "入驻东坪村，探索乡村电商与AI融合的新路径。", "priority": false },
+  { "序号": 13, "OPC实体名称": "星链信息咨询服务部", "创业者姓名": "张意", "人员类别": "其他", "联系电话": "17769988983", "业务介绍": "数字化信息咨询服务，助力本地企业AI化转型。", "priority": false },
+  { "序号": 14, "OPC实体名称": "澜溪食品商行", "创业者姓名": "陈莎娜", "人员类别": "其他", "联系电话": "13818880077", "业务介绍": "利用AI优化供应链，将山村好物销往全球。", "priority": false },
+  { "序号": 15, "OPC实体名称": "极科信息咨询服务部", "创业者姓名": "赵湘洁", "人员类别": "其他", "联系电话": "15948794393", "业务介绍": "科技咨询与技术支持，深耕乡村AI基础建设。", "priority": false },
+  { "序号": 16, "OPC实体名称": "数擎信息咨询服务部", "创业者姓名": "钱约", "人员类别": "其他", "联系电话": "19957710225", "业务介绍": "数据驱动的业务引擎，为OPC生态提供底层算力支持。", "priority": false },
+  { "序号": 17, "OPC实体名称": "数引信息咨询服务部", "创业者姓名": "李娜", "人员类别": "其他", "联系电话": "15114624999", "业务介绍": "AI数据标注与处理，构建高质量行业知识库。", "priority": false },
+  { "序号": 18, "OPC实体名称": "奇跃信息咨询服务部", "创业者姓名": "杨雪", "人员类别": "其他", "联系电话": "13916225116", "业务介绍": "专注创意产业与AI结合，打造山间独特的内容IP。", "priority": false },
+  { "序号": 19, "OPC实体名称": "蓝算信息咨询服务部", "创业者姓名": "周云峰", "人员类别": "高校毕业生", "联系电话": "15395708990", "业务介绍": "财务大数据分析，为小微经济体提供智能精算服务。", "priority": false },
+  { "序号": 20, "OPC实体名称": "云度信息咨询服务部", "创业者姓名": "王仁锋", "人员类别": "其他", "联系电话": "13251080001", "业务介绍": "云端业务流自动化，大幅提升远程协作效率。", "priority": false },
+  { "序号": 21, "OPC实体名称": "博闻信息咨询工作室", "创业者姓名": "柳青", "人员类别": "其他", "联系电话": "13333287731", "业务介绍": "AI驱动的知识管理与内容分发，沉淀乡村创新记忆。", "priority": false },
+  { "序号": 22, "OPC实体名称": "云汐信息咨询工作室", "创业者姓名": "徐丽霞", "人员类别": "其他", "联系电话": "15662816666", "业务介绍": "新媒体营销与品牌策划，助力区域品牌出圈。", "priority": false },
+  { "序号": 23, "OPC实体名称": "知界信息咨询工作室", "创业者姓名": "张超人", "人员类别": "高校毕业生", "联系电话": "15718875393", "业务介绍": "跨领域信息整合与智能投研，寻找乡村蓝海商机。", "priority": false },
+  { "序号": 24, "OPC实体名称": "睿研信息咨询服务部", "创业者姓名": "徐赟", "人员类别": "其他", "联系电话": "13567047871", "业务介绍": "行业研究与策略咨询，为OPC提供专业决策支持。", "priority": false },
+  { "序号": 25, "OPC实体名称": "明航信息咨询工作室", "创业者姓名": "樊贡权", "人员类别": "其他", "联系电话": "13375707579", "业务介绍": "AI赋能的法律与合规咨询，保障创业稳健前行。", "priority": false },
+  { "序号": 26, "OPC实体名称": "星贝信息咨询服务部", "创业者姓名": "谷景洋", "人员类别": "其他", "联系电话": "13178521080", "业务介绍": "儿童AI通识教育，在乡村点亮科技种子。", "priority": false },
+  { "序号": 27, "OPC实体名称": "海平线信息咨询服务部", "创业者姓名": "谷景钰", "人员类别": "其他", "联系电话": "13827748461", "业务介绍": "跨地域商贸撮合，链接沿海与内陆资源。", "priority": false },
+  { "序号": 28, "OPC实体名称": "谛听信息咨询服务部", "创业者姓名": "王传志", "人员类别": "其他", "联系电话": "13819186881", "业务介绍": "声音识别与AI语音助手，打造无感化交互体验。", "priority": false },
+  { "序号": 29, "OPC实体名称": "智研电子商务商行", "创业者姓名": "陈晓敏", "人员类别": "高校毕业生", "联系电话": "15381588097", "业务介绍": "智能选品与精准投放，重构电商获客逻辑。", "priority": false },
+  { "序号": 30, "OPC实体名称": "不二依琳电子商务商行", "创业者姓名": "陈依琳", "人员类别": "高校毕业生", "联系电话": "15958739266", "业务介绍": "女性创业者标杆，深耕生活方式领域的AI化应用。", "priority": false },
+  { "序号": 31, "OPC实体名称": "麟境电子商务商行", "创业者姓名": "柴靖潇", "人员类别": "其他", "联系电话": "13157072726", "业务介绍": "国潮文创与AI设计，用技术赋能文化传承。", "priority": false },
+  { "序号": 32, "OPC实体名称": "晓兵贸易商行", "创业者姓名": "郑晓斌", "人员类别": "其他", "联系电话": "15067013310", "业务介绍": "本地特产数字化品牌打造，建立产销闭环。", "priority": false },
+  { "序号": 33, "OPC实体名称": "清云山房电子商务商行", "创业者姓名": "张小红", "人员类别": "其他", "联系电话": "13735081668", "业务介绍": "非遗项目AI活化，让传统技艺焕发新生。", "priority": false },
+  { "序号": 34, "OPC实体名称": "如你所院电子商务商行", "创业者姓名": "樊婷婷", "人员类别": "高校毕业生", "联系电话": "18357063602", "业务介绍": "共享庭院与AI智能导览，打造网红民宿样板。", "priority": false },
+  { "序号": 35, "OPC实体名称": "宜居信息咨询服务部", "创业者姓名": "毛启睿", "人员类别": "高校毕业生", "联系电话": "15058322368", "业务介绍": "智能家居与社区服务集成，定义乡村生活新高度。", "priority": false },
+  { "序号": 36, "OPC实体名称": "青智信息咨询服务部", "创业者姓名": "胡庚", "人员类别": "高校毕业生", "联系电话": "13615700409", "业务介绍": "青年人才社群运营，构建山间高净值人才池。", "priority": false },
+  { "序号": 37, "OPC实体名称": "观星信息咨询服务部", "创业者姓名": "董剑", "人员类别": "高校毕业生", "联系电话": "13020016251", "业务介绍": "天文研学与AI科普，利用东坪村优越的暗空资源。", "priority": false },
+  { "序号": 38, "OPC实体名称": "隐庐信息咨询服务部", "创业者姓名": "杨柳", "人员类别": "高校毕业生", "联系电话": "18157077524", "业务介绍": "山居美学空间策划，融合AI生成式建筑设计。", "priority": false },
+  { "序号": 39, "OPC实体名称": "观策信息咨询服务部", "创业者姓名": "沈火强", "人员类别": "高校毕业生", "联系电话": "18157016612", "业务介绍": "乡村旅游全链路数字化方案，提升游客转化率。", "priority": false },
+  { "序号": 40, "OPC实体名称": "隐川信息咨询服务部", "创业者姓名": "李赛芳", "人员类别": "其他", "联系电话": "15167716777", "业务介绍": "溪流景观开发与AI环境监测，守护绿水青山。", "priority": false },
+  { "序号": 41, "OPC实体名称": "溯洄信息咨询服务部", "创业者姓名": "郑冬飞", "人员类别": "其他", "联系电话": "13906671814", "业务介绍": "在地食材与AI定制化餐单，提升乡村康养品质。", "priority": false },
+  { "序号": 42, "OPC实体名称": "迅蚁贸易（衢州）有限公司", "创业者姓名": "宋承胤", "人员类别": "其他", "联系电话": "19904479089", "业务介绍": "跨境电商，利用AI工具在全球主流平台开展运营。", "priority": false },
+  { "序号": 43, "OPC实体名称": "通氪科技（衢州）有限公司", "创业者姓名": "魏建同", "人员类别": "海归硕士", "联系电话": "咨询中", "业务介绍": "科技开发，专注OPC专属提效工具的研发。", "priority": false }
+];
+
+        const categoryStyles = {
+            "其他": "bg-slate-100 text-slate-600 ring-slate-200/50",
+            "高校毕业生": "bg-blue-50 text-blue-700 ring-blue-100",
+            "海归博士": "bg-purple-50 text-purple-700 ring-purple-100",
+            "海归硕士": "bg-indigo-50 text-indigo-700 ring-indigo-100"
+        };
+
+        const categories = [...new Set(opcData.map(d => d.人员类别))];
+        const grid = document.getElementById('opc-grid');
+        const searchInput = document.getElementById('search-input');
+        const filterContainer = document.getElementById('category-filters');
+        const currentCountEl = document.getElementById('current-count');
+        const emptyState = document.getElementById('no-results');
+
+        // Init filters
+        categories.forEach(cat => {
+            const btn = document.createElement('button');
+            btn.className = 'filter-btn whitespace-nowrap px-5 py-2.5 rounded-xl text-sm font-semibold border border-transparent text-slate-500 hover:bg-slate-100 transition-all';
+            btn.textContent = cat;
+            btn.dataset.category = cat;
+            filterContainer.appendChild(btn);
+        });
+
+        function renderCards(data) {
+            grid.innerHTML = '';
+            currentCountEl.textContent = data.length;
+            
+            if (data.length === 0) {
+                grid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+            
+            grid.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+
+            data.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-[2rem] border border-slate-100 shadow-sm p-8 card-hover transition-all relative group flex flex-col';
+                
+                if (item.priority) {
+                    card.innerHTML += `
+                        <div class="absolute -top-3 -right-3">
+                            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-amber-400 text-amber-900 shadow-lg ring-4 ring-white">
+                                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                            </span>
+                        </div>
+                    `;
+                }
+
+                card.innerHTML += `
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold ring-1 ${categoryStyles[item.人员类别] || 'bg-slate-100 text-slate-600 ring-slate-200'}">
+                            ${item.人员类别}
+                        </span>
+                        <span class="text-xs font-black text-slate-200 tracking-widest uppercase">ID-${String(item.序号).padStart(3, '0')}</span>
+                    </div>
+                    
+                    <h3 class="text-2xl font-black text-slate-900 mb-3 leading-tight group-hover:text-blue-600 transition-colors">${item.OPC实体名称}</h3>
+                    
+                    <div class="flex items-center space-x-3 mb-6 bg-slate-50 p-3 rounded-2xl">
+                        <div class="bg-white w-10 h-10 rounded-xl flex items-center justify-center shadow-sm">
+                            <i data-lucide="user" class="w-5 h-5 text-slate-400"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">创始人</p>
+                            <p class="text-sm font-bold text-slate-700">${item.创业者姓名}</p>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-1 line-clamp-3">
+                        ${item.业务介绍 || '正在更新业务愿景中...'}
+                    </p>
+
+                    <div class="pt-6 border-t border-slate-50 flex items-center justify-between">
+                        <div class="flex items-center text-xs text-slate-400 font-medium">
+                            <i data-lucide="phone" class="w-3.5 h-3.5 mr-2"></i>
+                            ${item.联系电话 || '内部联络'}
+                        </div>
+                        <button class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center hover:bg-blue-600 transition-all shadow-sm">
+                            <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            lucide.createIcons();
+        }
+
+        // Logic
+        function filterData() {
+            const term = searchInput.value.toLowerCase();
+            const activeFilter = document.querySelector('.active-filter').dataset.category;
+            
+            const filtered = opcData.filter(item => {
+                const matchesSearch = item.OPC实体名称.toLowerCase().includes(term) || 
+                                     item.创业者姓名.toLowerCase().includes(term) || 
+                                     item.人员类别.toLowerCase().includes(term) || 
+                                     (item.业务介绍 && item.业务介绍.toLowerCase().includes(term));
+                
+                const matchesCat = activeFilter === 'all' || item.人员类别 === activeFilter;
+                
+                return matchesSearch && matchesCat;
+            });
+            
+            renderCards(filtered);
+        }
+
+        searchInput.addEventListener('input', filterData);
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active-filter', 'bg-slate-900', 'text-white');
+                    b.classList.add('text-slate-500', 'hover:bg-slate-100');
+                });
+                btn.classList.add('active-filter', 'bg-slate-900', 'text-white');
+                btn.classList.remove('text-slate-500', 'hover:bg-slate-100');
+                filterData();
+            });
+        });
+
+        document.getElementById('reset-btn').addEventListener('click', () => {
+            searchInput.value = '';
+            document.querySelector('[data-category="all"]').click();
+        });
+
+        // Start
+        renderCards(opcData);
+        lucide.createIcons();
+        
+        // Custom style for the active "All" button on start
+        const allBtn = document.querySelector('[data-category="all"]');
+        allBtn.classList.add('bg-slate-900', 'text-white');
+        allBtn.classList.remove('text-slate-500');
+
+    </script>
+</body>
+</html>

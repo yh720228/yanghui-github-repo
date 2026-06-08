@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 13pt 30pt;
+  display: flex;
+  align-items: center;
+  gap: 12pt;
+}
+.header-bar { width: 5pt; height: 24pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 18pt; margin: 0; font-weight: bold; }
+.header p { color: #A8C8E8; font-size: 10pt; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 16pt 30pt 16pt;
+  gap: 14pt;
+}
+.timeline-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.timeline-title p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0 0 6pt 0; }
+.timeline {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.tl-item {
+  display: flex;
+  gap: 14pt;
+  align-items: stretch;
+  flex: 1;
+}
+.tl-left {
+  width: 80pt;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tl-time {
+  background: #1A3A5C;
+  border-radius: 4pt;
+  padding: 4pt 6pt;
+  width: 80pt;
+  box-sizing: border-box;
+}
+.tl-time p { color: #D4A017; font-size: 9pt; font-weight: bold; margin: 0; text-align: center; }
+.tl-item.gold .tl-time { background: #D4A017; }
+.tl-item.gold .tl-time p { color: #1A3A5C; }
+.tl-line {
+  width: 2pt;
+  background: #C8D8E8;
+  flex: 1;
+  margin: 2pt auto 0;
+}
+.tl-item:last-child .tl-line { display: none; }
+.tl-content {
+  flex: 1;
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 8pt 12pt;
+  margin-bottom: 8pt;
+  border-left: 3pt solid #C8D8E8;
+}
+.tl-item.gold .tl-content { border-left-color: #D4A017; background: #FFFDF0; }
+.tc-action p { color: #1A3A5C; font-size: 10.5pt; font-weight: bold; margin: 0 0 3pt 0; }
+.tc-detail p { color: #5A7A9A; font-size: 9pt; margin: 0; line-height: 1.4; }
+.tc-goal p { color: #D4A017; font-size: 8.5pt; margin: 2pt 0 0 0; font-weight: bold; }
+.right-col {
+  width: 230pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.qujiang-box {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 16pt;
+  flex: 1;
+}
+.qj-title p { color: #D4A017; font-size: 11pt; font-weight: bold; margin: 0 0 10pt 0; }
+.qj-vision p { color: #FFFFFF; font-size: 10.5pt; margin: 0 0 12pt 0; line-height: 1.7; }
+.qj-vision span { color: #D4A017; font-weight: bold; }
+.qj-items { display: flex; flex-direction: column; gap: 6pt; }
+.qj-item { display: flex; gap: 8pt; align-items: flex-start; }
+.qj-dot { width: 6pt; height: 6pt; background: #D4A017; border-radius: 50%; margin-top: 4pt; flex-shrink: 0; }
+.qj-text p { color: #A8C8E8; font-size: 9.5pt; margin: 0; line-height: 1.4; }
+.opc-slogan {
+  background: #D4A017;
+  border-radius: 6pt;
+  padding: 10pt 14pt;
+  text-align: center;
+}
+.opc-slogan p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <div>
+    <h1>落地路径：从今天开始，一步一步来</h1>
+    <p>建议行动计划 · 可根据实际情况调整</p>
+  </div>
+</div>
+<div class="body">
+  <div class="timeline-col">
+    <div class="timeline-title"><p>四步走落地计划：</p></div>
+    <div class="timeline">
+      <div class="tl-item gold">
+        <div class="tl-left">
+          <div class="tl-time"><p>培训当天</p></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <div class="tc-action"><p>完成配置，带走幕僚</p></div>
+          <div class="tc-detail"><p>SOUL + MEMORY + SKILLS 三件套配置完成，完成首次对话测试</p></div>
+          <div class="tc-goal"><p>目标：今天就能用</p></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left">
+          <div class="tl-time"><p>本周内</p></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <div class="tc-action"><p>用AI完成1份真实材料</p></div>
+          <div class="tc-detail"><p>选择一项当周工作（汇报、方案、讲话稿），用政务幕僚生成初稿，实测效果</p></div>
+          <div class="tc-goal"><p>目标：验证效果，建立信心</p></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left">
+          <div class="tl-time"><p>本月内</p></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <div class="tc-action"><p>沉淀3-5个专属模板</p></div>
+          <div class="tc-detail"><p>将高频使用的指令保存为模板，形成本单位的"AI提示词库"，可共享给同事</p></div>
+          <div class="tc-goal"><p>目标：形成可复用的工作方法</p></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left">
+          <div class="tl-time"><p>季度内</p></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <div class="tc-action"><p>推动单位制度化</p></div>
+          <div class="tc-detail"><p>在部门/科室推广使用，形成"AI辅助+人工审核"的标准工作流程</p></div>
+          <div class="tc-goal"><p>目标：全科室提效</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="qujiang-box">
+      <div class="qj-title"><p>衢江区的战略机遇</p></div>
+      <div class="qj-vision">
+        <p>衢江区有机会成为<span>浙江省政务OPC的先行探索地</span>，让干部效能走在全省前列。</p>
+      </div>
+      <div class="qj-items">
+        <div class="qj-item"><div class="qj-dot"></div><div class="qj-text"><p>对标苏州、深圳OPC政策先发优势，率先建立政务AI应用标准</p></div></div>
+        <div class="qj-item"><div class="qj-dot"></div><div class="qj-text"><p>每位干部配一个AI幕僚，等于全区政务系统的集体提效</p></div></div>
+        <div class="qj-item"><div class="qj-dot"></div><div class="qj-text"><p>"凡人OPC"理念：技术不是精英专利，每个干部都可以用好AI</p></div></div>
+      </div>
+    </div>
+    <div class="opc-slogan">
+      <p>政务OPC核心公式：<br>治理经验 × AI辅助 = 超级干部</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

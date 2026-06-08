@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0f1e14; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background: #0f1e14;
+}
+.header {
+  width: 720pt; height: 64pt;
+  background: #0a2618;
+  display: flex;
+  align-items: center;
+  padding: 0 54pt;
+  box-sizing: border-box;
+  border-bottom: 3pt solid #C9A84C;
+}
+.header h2 {
+  color: #ffffff;
+  font-size: 18pt;
+  margin: 0;
+  font-weight: bold;
+}
+.header-sub p {
+  color: #C9A84C;
+  font-size: 10pt;
+  margin: 0 0 0 16pt;
+}
+.content {
+  flex: 1;
+  display: flex;
+  padding: 18pt 54pt 16pt 54pt;
+  box-sizing: border-box;
+  gap: 20pt;
+}
+.left-kpis {
+  width: 240pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.kpi-card {
+  background: #132b1c;
+  border-radius: 5pt;
+  padding: 10pt 14pt;
+  border-left: 4pt solid #C9A84C;
+}
+.kpi-label p {
+  color: #7ab898;
+  font-size: 8.5pt;
+  margin: 0 0 3pt 0;
+}
+.kpi-value p {
+  color: #C9A84C;
+  font-size: 20pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1;
+}
+.kpi-note p {
+  color: #a0c8b0;
+  font-size: 8pt;
+  margin: 2pt 0 0 0;
+}
+.right-chart {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.chart-title p {
+  color: #ffffff;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 12pt 0;
+}
+.bar-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10pt;
+}
+.bar-year p {
+  color: #7ab898;
+  font-size: 9pt;
+  margin: 0;
+  width: 30pt;
+}
+.bar-track {
+  flex: 1;
+  height: 22pt;
+  background: #0a2618;
+  border-radius: 3pt;
+  position: relative;
+  overflow: hidden;
+}
+.bar-fill-1 { background: #1a5c3a; height: 100%; width: 44%; border-radius: 3pt; }
+.bar-fill-2 { background: #1a7040; height: 100%; width: 70%; border-radius: 3pt; }
+.bar-fill-3 { background: #C9A84C; height: 100%; width: 88%; border-radius: 3pt; }
+.bar-fill-4 { background: #d4af60; height: 100%; width: 93%; border-radius: 3pt; }
+.bar-fill-5 { background: #dbb96e; height: 100%; width: 96%; border-radius: 3pt; }
+.bar-label p {
+  color: #e8f4ec;
+  font-size: 8.5pt;
+  margin: 0;
+  width: 72pt;
+  font-weight: bold;
+}
+.bar-pct p {
+  color: #7ab898;
+  font-size: 8pt;
+  margin: 0;
+  width: 36pt;
+}
+.bottom-note p {
+  color: #4a7a5a;
+  font-size: 8pt;
+  margin: 8pt 0 0 0;
+  font-style: italic;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h2>单点投资回报 · 财务模型</h2>
+  <div class="header-sub"><p>30间房标准单元 · 5年预测</p></div>
+</div>
+<div class="content">
+  <div class="left-kpis">
+    <div class="kpi-card">
+      <div class="kpi-label"><p>前期总投入</p></div>
+      <div class="kpi-value"><p>146万</p></div>
+      <div class="kpi-note"><p>装修+设备+流动资金</p></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><p>盈亏平衡入住率</p></div>
+      <div class="kpi-value"><p>20.3%</p></div>
+      <div class="kpi-note"><p>每天仅需12人在营即不亏</p></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><p>预计回本年限</p></div>
+      <div class="kpi-value"><p>1年内</p></div>
+      <div class="kpi-note"><p>第1年EBITDA约150万</p></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><p>5年累计ROI</p></div>
+      <div class="kpi-value"><p>~990%</p></div>
+      <div class="kpi-note"><p>5年累计净利润约1448万</p></div>
+    </div>
+  </div>
+  <div class="right-chart">
+    <div class="chart-title"><p>年度EBITDA趋势（万元）</p></div>
+    <div class="bar-container">
+      <div class="bar-row">
+        <div class="bar-year"><p>第1年</p></div>
+        <div class="bar-track"><div class="bar-fill-1"></div></div>
+        <div class="bar-label"><p>150万</p></div>
+        <div class="bar-pct"><p>40%入住</p></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-year"><p>第2年</p></div>
+        <div class="bar-track"><div class="bar-fill-2"></div></div>
+        <div class="bar-label"><p>253万</p></div>
+        <div class="bar-pct"><p>65%入住</p></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-year"><p>第3年</p></div>
+        <div class="bar-track"><div class="bar-fill-3"></div></div>
+        <div class="bar-label"><p>327万</p></div>
+        <div class="bar-pct"><p>80%入住</p></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-year"><p>第4年</p></div>
+        <div class="bar-track"><div class="bar-fill-4"></div></div>
+        <div class="bar-label"><p>352万</p></div>
+        <div class="bar-pct"><p>85%入住</p></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-year"><p>第5年</p></div>
+        <div class="bar-track"><div class="bar-fill-5"></div></div>
+        <div class="bar-label"><p>367万</p></div>
+        <div class="bar-pct"><p>88%入住</p></div>
+      </div>
+    </div>
+    <div class="bottom-note"><p>注：EBITDA不含折旧/税费，实际净利润以财务精算为准。详见配套Excel模型。</p></div>
+  </div>
+</div>
+</body>
+</html>

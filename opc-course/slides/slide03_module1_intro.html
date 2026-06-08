@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #1A3A5C; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1A3A5C;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+}
+.left-panel {
+  width: 220pt;
+  height: 405pt;
+  background: #D4A017;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30pt 24pt;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.mod-num p {
+  color: #1A3A5C;
+  font-size: 60pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1;
+  opacity: 0.3;
+}
+.mod-label p {
+  color: #1A3A5C;
+  font-size: 10pt;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0 0 10pt 0;
+  text-transform: uppercase;
+}
+.mod-title p {
+  color: #1A3A5C;
+  font-size: 18pt;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.4;
+}
+.right-panel {
+  flex: 1;
+  padding: 30pt 36pt;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.question-block {
+  margin-bottom: 20pt;
+}
+.question-block p {
+  color: #D4A017;
+  font-size: 14pt;
+  font-weight: bold;
+  margin: 0 0 10pt 0;
+}
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.answer-item {
+  background: rgba(255,255,255,0.07);
+  border-left: 3pt solid #5A8AB0;
+  padding: 8pt 14pt;
+  border-radius: 0 4pt 4pt 0;
+}
+.answer-item p {
+  color: #E8F0F8;
+  font-size: 11.5pt;
+  margin: 0;
+  line-height: 1.5;
+}
+.answer-item.gold {
+  border-left-color: #D4A017;
+  background: rgba(212,160,23,0.12);
+}
+.answer-item.gold p {
+  color: #FFE88A;
+}
+</style>
+</head>
+<body>
+<div class="left-panel">
+  <div class="mod-num"><p>01</p></div>
+  <div class="mod-label"><p>MODULE</p></div>
+  <div class="mod-title"><p>时代破局<br>AI浪潮下<br>干部的<br>新挑战</p></div>
+</div>
+<div class="right-panel">
+  <div class="question-block">
+    <p>开场思考：您平均每天要处理多少份文件、会议、汇报？</p>
+  </div>
+  <div class="answers">
+    <div class="answer-item">
+      <p>一位区级干部，平均每天要审阅 <b>20-40 份</b>材料，参加 <b>4-6 个</b>会议</p>
+    </div>
+    <div class="answer-item">
+      <p>每年要撰写或把关 <b>数百份</b>政府文件、调研报告、讲话稿</p>
+    </div>
+    <div class="answer-item gold">
+      <p>而 AI，可以成为你 24 小时在线、永不疲倦的"数字参谋"——<br>今天，我们就来把它做出来，带回去。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

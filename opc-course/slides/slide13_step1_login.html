@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 11pt 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left { display: flex; align-items: center; gap: 12pt; }
+.header-bar { width: 5pt; height: 22pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 17pt; margin: 0; font-weight: bold; }
+.step-badge {
+  background: #D4A017;
+  padding: 4pt 14pt;
+  border-radius: 4pt;
+}
+.step-badge p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 18pt 30pt 16pt;
+  gap: 20pt;
+}
+.left-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12pt;
+}
+.platform-intro {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 16pt 18pt;
+}
+.platform-name p {
+  color: #D4A017;
+  font-size: 16pt;
+  font-weight: bold;
+  margin: 0 0 6pt 0;
+}
+.platform-desc p {
+  color: #FFFFFF;
+  font-size: 10.5pt;
+  margin: 0 0 10pt 0;
+  line-height: 1.6;
+}
+.platform-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6pt;
+}
+.feat-tag p {
+  color: #1A3A5C;
+  font-size: 8.5pt;
+  background: #D4A017;
+  padding: 2pt 8pt;
+  border-radius: 3pt;
+  margin: 0;
+  display: inline;
+}
+.login-steps {
+  background: #FFFFFF;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+  flex: 1;
+}
+.login-title p {
+  color: #1A3A5C;
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0 0 10pt 0;
+}
+.lstep {
+  display: flex;
+  align-items: flex-start;
+  gap: 10pt;
+  margin-bottom: 8pt;
+}
+.lstep-num {
+  width: 20pt;
+  height: 20pt;
+  background: #1A3A5C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.lstep-num p { color: #D4A017; font-size: 9pt; font-weight: bold; margin: 0; text-align: center; }
+.lstep-text p { color: #2A4A6A; font-size: 10pt; margin: 0; line-height: 1.5; }
+.lstep-text span { color: #D4A017; font-weight: bold; }
+.right-col {
+  width: 240pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.qr-box {
+  background: #FFFFFF;
+  border-radius: 8pt;
+  padding: 16pt;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2pt solid #1A3A5C;
+  flex: 1;
+}
+.qr-placeholder {
+  width: 120pt;
+  height: 120pt;
+  background: #F0F4F8;
+  border: 2pt dashed #B0C4D8;
+  border-radius: 6pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10pt;
+}
+.qr-placeholder p { color: #8AA0B8; font-size: 9pt; text-align: center; margin: 0; line-height: 1.5; }
+.qr-url p { color: #5A7A9A; font-size: 9pt; text-align: center; margin: 0; }
+.qr-url span { color: #1A3A5C; font-weight: bold; }
+.tip-box {
+  background: #FFF9E6;
+  border: 1pt solid #D4A017;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.tip-box p { color: #8A6000; font-size: 9pt; margin: 0; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-left">
+    <div class="header-bar"></div>
+    <h1>第一步：登录 Accio Work，开始搭建</h1>
+  </div>
+  <div class="step-badge"><p>实操步骤 1/5</p></div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="platform-intro">
+      <div class="platform-name"><p>Accio Work</p></div>
+      <div class="platform-desc"><p>专业AI智能体工作平台，支持创建、配置、部署专属AI助手。无需代码，通过对话即可构建属于您的政务幕僚。</p></div>
+      <div class="platform-features">
+        <div class="feat-tag"><p>无需编程</p></div>
+        <div class="feat-tag"><p>中文友好</p></div>
+        <div class="feat-tag"><p>支持记忆注入</p></div>
+        <div class="feat-tag"><p>多工具集成</p></div>
+        <div class="feat-tag"><p>手机/电脑均可</p></div>
+      </div>
+    </div>
+    <div class="login-steps">
+      <div class="login-title"><p>登录操作步骤：</p></div>
+      <div class="lstep">
+        <div class="lstep-num"><p>1</p></div>
+        <div class="lstep-text"><p>扫描右侧二维码，或在浏览器打开 <span>work.accio.ai</span></p></div>
+      </div>
+      <div class="lstep">
+        <div class="lstep-num"><p>2</p></div>
+        <div class="lstep-text"><p>点击"注册/登录"，使用<span>手机号</span>快速注册账号</p></div>
+      </div>
+      <div class="lstep">
+        <div class="lstep-num"><p>3</p></div>
+        <div class="lstep-text"><p>登录成功后，进入主界面，找到左侧菜单中的 <span>"Agents（智能体）"</span></p></div>
+      </div>
+      <div class="lstep">
+        <div class="lstep-num"><p>4</p></div>
+        <div class="lstep-text"><p>点击 <span>"+ 新建智能体"</span>，准备开始创建您的专属政务幕僚</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="qr-box">
+      <div class="qr-placeholder"><p>Accio Work<br>二维码<br>（培训现场贴出）</p></div>
+      <div class="qr-url"><p>访问地址：<br><span>work.accio.ai</span></p></div>
+    </div>
+    <div class="tip-box">
+      <p>提示：建议提前注册好账号。如遇网络问题，可先查看讲师演示，稍后在办公室完成配置。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

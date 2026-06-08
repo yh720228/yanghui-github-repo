@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #F4F7FA; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F7FA;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1A3A5C;
+  padding: 11pt 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left { display: flex; align-items: center; gap: 12pt; }
+.header-bar { width: 5pt; height: 22pt; background: #D4A017; flex-shrink: 0; }
+.header h1 { color: #FFFFFF; font-size: 17pt; margin: 0; font-weight: bold; }
+.step-badge { background: #D4A017; padding: 4pt 14pt; border-radius: 4pt; }
+.step-badge p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0; }
+.body {
+  flex: 1;
+  display: flex;
+  padding: 16pt 30pt 14pt;
+  gap: 16pt;
+}
+.left-col {
+  width: 230pt;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.memory-intro {
+  background: #1A3A5C;
+  border-radius: 8pt;
+  padding: 14pt 16pt;
+}
+.memory-label p { color: #D4A017; font-size: 13pt; font-weight: bold; margin: 0 0 6pt 0; }
+.memory-def p { color: #A8C8E8; font-size: 9.5pt; margin: 0 0 10pt 0; line-height: 1.6; }
+.memory-what p { color: #FFFFFF; font-size: 10pt; font-weight: bold; margin: 0 0 6pt 0; }
+.mem-item { display: flex; gap: 8pt; margin-bottom: 5pt; }
+.mem-icon p { color: #D4A017; font-size: 10pt; margin: 0; flex-shrink: 0; }
+.mem-text p { color: #E8F0F8; font-size: 9.5pt; margin: 0; line-height: 1.4; }
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.grid-title p { color: #1A3A5C; font-size: 11pt; font-weight: bold; margin: 0 0 4pt 0; }
+.mem-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8pt;
+  flex: 1;
+  align-content: flex-start;
+}
+.mem-card {
+  width: calc(50% - 4pt);
+  background: #FFFFFF;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+  box-sizing: border-box;
+  border-top: 3pt solid #1A3A5C;
+}
+.mem-card.gold { border-top-color: #D4A017; background: #FFFDF0; }
+.mc-title p { color: #1A3A5C; font-size: 10pt; font-weight: bold; margin: 0 0 4pt 0; }
+.mem-card.gold .mc-title p { color: #8A6000; }
+.mc-content p { color: #5A7A9A; font-size: 8.5pt; margin: 0; line-height: 1.5; }
+.mc-example p { color: #8AA0B8; font-size: 8pt; margin: 4pt 0 0 0; font-style: italic; }
+.how-to-add {
+  background: #E8F2FF;
+  border-left: 3pt solid #1A3A5C;
+  padding: 8pt 12pt;
+  border-radius: 0 4pt 4pt 0;
+}
+.how-to-add p { color: #2A4A6A; font-size: 9.5pt; margin: 0; line-height: 1.5; }
+.how-to-add span { color: #1A3A5C; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-left">
+    <div class="header-bar"></div>
+    <h1>第三步：注入 MEMORY——让幕僚了解衢江、了解您</h1>
+  </div>
+  <div class="step-badge"><p>实操步骤 3/5</p></div>
+</div>
+<div class="body">
+  <div class="left-col">
+    <div class="memory-intro">
+      <div class="memory-label"><p>MEMORY = 专属笔记本</p></div>
+      <div class="memory-def"><p>让AI记住您最重要的背景信息，每次对话时自动调用，无需反复解释</p></div>
+      <div class="memory-what"><p>应该注入哪些记忆？</p></div>
+      <div class="mem-item"><div class="mem-icon"><p>▶</p></div><div class="mem-text"><p>衢江区基本区情（面积、人口、产业结构）</p></div></div>
+      <div class="mem-item"><div class="mem-icon"><p>▶</p></div><div class="mem-text"><p>2026年度重点工作和十大项目清单</p></div></div>
+      <div class="mem-item"><div class="mem-icon"><p>▶</p></div><div class="mem-text"><p>本单位职能职责与主要业务范围</p></div></div>
+      <div class="mem-item"><div class="mem-icon"><p>▶</p></div><div class="mem-text"><p>个人写作风格偏好（简洁/详尽/标题党）</p></div></div>
+      <div class="mem-item"><div class="mem-icon"><p>▶</p></div><div class="mem-text"><p>常用数据口径（数字要精确到哪一级）</p></div></div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="grid-title"><p>可立即录入的四类核心记忆（课堂现场完成）：</p></div>
+    <div class="mem-grid">
+      <div class="mem-card gold">
+        <div class="mc-title"><p>区情基础数据</p></div>
+        <div class="mc-content"><p>衢江区基本情况：总面积1748平方公里，常住人口约34万，下辖X个镇（街道），是衢州市主城区……</p></div>
+        <div class="mc-example"><p>→ 现在在Accio Work记忆中输入</p></div>
+      </div>
+      <div class="mem-card gold">
+        <div class="mc-title"><p>年度工作重点</p></div>
+        <div class="mc-content"><p>2026年衢江区政府工作重点：数字经济、绿色发展、共同富裕示范、营商环境提升……（可直接粘贴工作报告摘要）</p></div>
+        <div class="mc-example"><p>→ 粘贴政府工作报告核心段落</p></div>
+      </div>
+      <div class="mem-card">
+        <div class="mc-title"><p>公文写作偏好</p></div>
+        <div class="mc-content"><p>我偏好简洁有力的公文风格：段落不超过200字，每条要点单列，避免空话套话，数字要具体。</p></div>
+        <div class="mc-example"><p>→ 用自己的话描述风格要求</p></div>
+      </div>
+      <div class="mem-card">
+        <div class="mc-title"><p>常用联系人/机构</p></div>
+        <div class="mc-content"><p>市委市政府主要领导、区直主要部门负责人、重点企业联系人等（仅录入公开信息）</p></div>
+        <div class="mc-example"><p>→ 按需酌情录入</p></div>
+      </div>
+    </div>
+    <div class="how-to-add">
+      <p>操作：在Accio Work智能体设置中找到 <span>"记忆（Memory）"</span> 模块，点击"添加记忆"，将上方内容逐条粘贴，保存。首次录入<span>2-3条</span>即可开始使用。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
